@@ -1,2 +1,2 @@
-name = "Grace"
+name = "Ada"
 print("Hello,", name)
