@@ -1,2 +1,2 @@
-name = "Alan"
+name = "GitHub"
 print("Hello,", name)
